@@ -1,0 +1,1 @@
+# MPI-Soma-de-Quadrados-com-Validacao
